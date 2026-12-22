@@ -43,3 +43,7 @@ Abaixo está sua linha do tempo, você deve manter apenas a linha do tempo [bran
 | * fd557dc (segundo_onibus) [pegou o segundo onibus]
 |* 8107bdd [fim da linha]
 ```
+
+## Contexto técnico
+
+Template de exercício para aprendizagem de Git: interpretar um grafo de commits, navegar entre estados e gerenciar ramificações de forma consciente. Use uma cópia do repositório para praticar; os commits fazem parte do cenário didático e não devem ser regravados para atualizar a documentação. Veja também o [mini-curso Git](https://github.com/EneasDavid/git).
